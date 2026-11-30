@@ -1,0 +1,75 @@
+{
+  "network": "Ethereum Local EVM (Ganache Mainnet Simulator)",
+  "contracts": {
+    "ViFinBERTOracle": "0x39d5Ee45006cc84008BE47E262A22aaeB8104423",
+    "RWAFractionalPool": "0x58077181767eD7C67e4fd76b6473DF7bBC391967"
+  },
+  "accounts": {
+    "deployer": "0xBED4b77e006e2F3b7542BBa0851549035ADFB4bb",
+    "oracleAdmin": "0x00287c13B70dd2585AA2AeCCA6B1F3F68F2D1b37",
+    "smartMoney": "0xCAbE45946cA3B53e5CFA705772745609D99edDdb",
+    "middleClass": "0x94936a351562180aC5E0DB01f3dc3c85e6338A84",
+    "lowIncome": "0x354427019b883CA1a2924c4a9cE81cDf33F674f3"
+  },
+  "transactions": [
+    {
+      "step": "1. Deploy ViFinBERTOracle",
+      "contract": "ViFinBERTOracle",
+      "address": "0x39d5Ee45006cc84008BE47E262A22aaeB8104423",
+      "txHash": "0xd58109e7e5fe63526ae53e5ceda70f5c369c460404a870505a6af9ecc5df75da",
+      "blockNumber": 1,
+      "gasUsed": "430582"
+    },
+    {
+      "step": "2. Deploy RWAFractionalPool",
+      "contract": "RWAFractionalPool",
+      "address": "0x58077181767eD7C67e4fd76b6473DF7bBC391967",
+      "txHash": "0xa4b8aff17e082b25f2b9aab221d01484a3c9bdd4b7fc7f18810cf2be0c5967a8",
+      "blockNumber": 2,
+      "gasUsed": "2833952"
+    },
+    {
+      "step": "Giao dịch 1: Cấp thanh khoản Smart Money",
+      "action": "provideSmartMoneyLiquidity(10 ETH)",
+      "txHash": "0x6bd8144429a51f194b1ef3f0959186f8e0e36ad37798861220c1abf469585262",
+      "blockNumber": 3,
+      "gasUsZed": "67890"
+    },
+    {
+      "step": "Giao dịch 2: Phân mảnh 8% BĐS giải cứu dòng tiền",
+      "action": "fractionalizeAsset(8% of 10 ETH = 0.8 ETH)",
+      "txHash": "0xfdf4b9784c51dd8601207624e8a98a4168f3c69ac7ba72ec9e54e8b77130b710",
+      "blockNumber": 4,
+      "gasUsed": "272782"
+    },
+    {
+      "step": "Giao dịch 3: Đầu tư vi mô Hộ nghèo",
+      "action": "investMicro(0.05 ETH, assetId=1)",
+      "txHash": "0x531839c4d70a39e41113782ed60d8645cb1d86e2bb098b2b55d8325c5d76846e",
+      "blockNumber": 5,
+      "gasUsed": "130355"
+    },
+    {
+      "step": "Giao dịch 4: Oracle cập nhật cảm xúc vĩ mô",
+      "action": "updateMacroSentiment(-150, -60, 85)",
+      "txHash": "0x37514b2c7b281dbe1c0e9b6c82ec509987e5331d521ef53e4e842931ed0e5303",
+      "blockNumber": 6,
+      "gasUsed": "61749"
+    },
+    {
+      "step": "Giao dịch 5: Kích hoạt Anti-Foreclosure",
+      "action": "checkAndTriggerAntiForeclosure() -> Active",
+      "txHash": "0x6dfb42f797cb4e3a030252349e0e7436866e0511e626aef0fca61708deed7c4e",
+      "blockNumber": 7,
+      "gasUsed": "53711"
+    },
+    {
+      "step": "Giao dịch 6: Chuộc lại BĐS (Buy-back)",
+      "action": "buyBackFractionalTokens(assetId=1, 0.864 ETH)",
+      "txHash": "0x245be0c9a7818afa414aa4ee8932c4041200c4de2bb2c70dece36503b92063d9",
+      "blockNumber": 8,
+      "gasUsed": "56650"
+    }
+  ],
+  "timestamp": "2026-11-28T15:53:55.729Z"
+}

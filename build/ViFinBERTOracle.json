@@ -1,0 +1,143 @@
+{
+  "contractName": "ViFinBERTOracle",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "int256",
+          "name": "sentimentScore",
+          "type": "int256"
+        },
+        {
+          "indexed": false,
+          "internalType": "int256",
+          "name": "deltaSent",
+          "type": "int256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "riskIndex",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "name": "MacroSentimentUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "admin",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "deltaSentiment",
+      "outputs": [
+        {
+          "internalType": "int256",
+          "name": "",
+          "type": "int256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "isCrisisTriggered",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "lastUpdated",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "latestSentimentScore",
+      "outputs": [
+        {
+          "internalType": "int256",
+          "name": "",
+          "type": "int256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "macroRiskIndex",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "int256",
+          "name": "_sentimentScore",
+          "type": "int256"
+        },
+        {
+          "internalType": "int256",
+          "name": "_deltaSent",
+          "type": "int256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_riskIndex",
+          "type": "uint256"
+        }
+      ],
+      "name": "updateMacroSentiment",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "60808060405234610036575f80546001600160a01b031916331790556109c460015560146003554260045561023c908161003b8239f35b5f80fdfe608060408181526004361015610013575f80fd5b5f91823560e01c908162c9caaf146101ea575080631bba85fb146101b05780634034f3b6146101925780635044c542146100d15780635e6f7055146100b3578063d0b06f5d146100955763f851a4401461006b575f80fd5b34610091578160031936011261009157905490516001600160a01b039091168152602090f35b5080fd5b50346100915781600319360112610091576020906004549051908152f35b50346100915781600319360112610091576020906002549051908152f35b50346100915760603660031901126100915781546004359160443591602435906001600160a01b0316330361014e579183916080937f8c879fdf8b6426c0e8d23de7ca8c2aa65de347a0d2a015742ce922127d115bd59560015580600255826003554260045581519384526020840152820152426060820152a180f35b815162461bcd60e51b815260206004820152601e60248201527f4368692041646d696e2064756f6320636170206e686174204f7261636c6500006044820152606490fd5b50346100915781600319360112610091576020906001549051908152f35b5034610091578160031936011261009157602090603119600254129081156101db575b519015158152f35b905060416003541015906101d3565b8390346100915781600319360112610091576020906003548152f3fea2646970667358221220d81f6382beb251c360d5ae25ed60ad85551ddfd6e319e8432cc67c81fb4bd03064736f6c63430008140033"
+}

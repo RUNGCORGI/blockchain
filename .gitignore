@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+
+# Python cache & environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Large files exceeding GitHub 100MB limit
+*.zip
+*.rar
+*.7z
+data/*.parquet
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
